@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small helpers */
+html, body, #root { height: 100%; }
+body { @apply bg-gray-100; }
+.container-max { max-width: 1100px; margin-left: auto; margin-right: auto; }
+.card { @apply bg-white rounded-lg shadow p-5; }
+.badge { @apply inline-block px-3 py-1 rounded-full text-sm font-semibold; }
+.platform-zomato { background: #ef4444; color: white; }
+.platform-swiggy { background: #f97316; color: white; }
+.status-pending { @apply bg-yellow-100 text-yellow-800; }
+.status-processing { @apply bg-blue-100 text-blue-800; }
+.status-cancelled { @apply bg-gray-100 text-gray-800; }
